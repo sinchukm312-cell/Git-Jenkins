@@ -7,7 +7,7 @@ trigger:
 - main
 
 pool:
-  vmImage: ubuntu-latest
+  name-MyAgent: ubuntu-latest
 
 steps:
 - task: Maven@3
